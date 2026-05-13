@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@100;300;400;500;700;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-bengali: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+  --font-display: "Orbitron", sans-serif;
+
+  --color-neon-green: #00ff66;
+  --color-neon-orange: #ff9900;
+  --color-dark-bg: #0f0f0f;
+  --color-dark-card: #1a1a1a;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-white font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .neon-border {
+    @apply border border-neon-green/50 shadow-[0_0_10px_rgba(0,255,102,0.2)];
+  }
+  .neon-text {
+    @apply text-neon-green drop-shadow-[0_0_8px_rgba(0,255,102,0.5)];
+  }
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+}

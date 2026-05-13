@@ -1,0 +1,6 @@
+{
+  "name": "COC Shop BD",
+  "description": "Premium Bengali gaming top-up eCommerce platform for Clash of Clans in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Firebase", "AI Chatbot", "eCommerce"]
+}
